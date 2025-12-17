@@ -1,0 +1,19 @@
+[
+    {
+        "nombre": "MATERIAL DE IMPRESION",
+        "es_sistema": true
+    },
+    {
+        "nombre": "MERCANCIAS PARA LA VENTA",
+        "es_sistema": true
+    },
+    {
+        "nombre": "INSUMOS"
+    },
+    {
+        "nombre": "MATERIAL DE OFICINA"
+    },
+    {
+        "nombre": "MEDIOS DE TECNOLOGIA"
+    }
+]

@@ -1,0 +1,80 @@
+[
+    {
+        "nombre": "Servicio de Timbrado de Hojas",
+        "operacion": "Impresión",
+        "precio": 2.00
+    },
+    {
+        "nombre": "Impresión a Laser/Tinta (Solo Texto)",
+        "operacion": "Impresión",
+        "precio": 8.00
+    },
+    {
+        "nombre": "Impresión a Laser/Tinta (Solo Texto) Tiro y Retiro",
+        "operacion": "Impresión",
+        "precio": 12.00
+    },
+
+    {
+        "nombre": "Impresión a Laser/Tinta (Solo Texto a Color)",
+        "operacion": "Impresión",
+        "precio": 10.00
+    },
+    {
+        "nombre": "Impresión a Laser/Tinta (Texto con Imágen a Media Carta)",
+        "operacion": "Impresión",
+        "precio": 15.00
+    },
+    {
+        "nombre": "Impresión a Laser/Tinta (Texto a Color con Imágen a Media Carta)",
+        "operacion": "Impresión",
+        "precio": 15.00
+    },
+    {
+        "nombre": "Impresión a Laser/Tinta (Imágen)",
+        "operacion": "Impresión",
+        "precio": 20.00
+    },
+    {
+        "nombre": "Impresión a Laser/Tinta (Imágen en HD)",
+        "operacion": "Impresión",
+        "precio": 30.00
+    },
+    {
+        "nombre": "Encuadernación de Documentos (Canutillo de 6mm(25h))",
+        "operacion": "Encuadernación",
+        "precio": 70.00
+    },
+    {
+        "nombre": "Encuadernación de Documentos (Canutillo de 8mm(45h))",
+        "operacion": "Encuadernación",
+        "precio": 95.00
+    },
+    {
+        "nombre": "Encuadernación de Documentos (Canutillo de 10mm(65h))",
+        "operacion": "Encuadernación",
+        "precio": 125.00
+    },
+    {
+        "nombre": "Encuadernación de Documentos (Canutillo de 12mm(95h))",
+        "operacion": "Encuadernación",
+        "precio": 140.00
+    },
+    {
+        "nombre": "Encuadernación de Documentos (Canutillo de 14mm(125h))",
+        "operacion": "Encuadernación",
+        "precio": 150.00
+    },
+    {
+        "nombre": "Mecanografía de Documentos",
+        "operacion": "Otros Servicios",
+        "precio": 10.00
+    },
+    {
+        "nombre": "Escaneo de Documentos",
+        "operacion": "Otros Servicios",
+        "precio": 10.00
+    }
+
+
+]

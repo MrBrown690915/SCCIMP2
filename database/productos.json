@@ -1,0 +1,103 @@
+[
+    {
+        "codigo": "A00001",
+        "nombre": "Paquete de Hojas Blancas 500 Unidades",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 125.00,
+        "estado": 1,
+        "categoria_id": 1,
+        "medida_id": 2
+    },
+    {
+        "codigo": "A00002",
+        "nombre": "Paquete de Hojas Blancas 1000 Unidades",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 135.00,
+        "estado": 1,
+        "categoria_id": 1,
+        "medida_id": 2
+    },
+    {
+        "codigo": "A00003",
+        "nombre": "Teclado mecánico Corsair K60",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 35.00,
+        "estado": 1,
+        "categoria_id": 5,
+        "medida_id": 3
+    },
+    {
+        "codigo": "A00004",
+        "nombre": "Papel Para Impresora A4",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 35.00,
+        "estado": 1,
+        "categoria_id": 2,
+        "medida_id": 2
+    },
+    {
+        "codigo": "A00005",
+        "nombre": "Carpetas de Presentación",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 35.00,
+        "estado": 1,
+        "categoria_id": 2,
+        "medida_id": 2
+    },
+    {
+        "codigo": "A00006",
+        "nombre": "Impresora HP LaserJet",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 35.00,
+        "estado": 1,
+        "categoria_id": 5,
+        "medida_id": 3
+    },
+    {
+        "codigo": "A00007",
+        "nombre": "Monitor Samsung 24",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 35.00,
+        "estado": 1,
+        "categoria_id": 5,
+        "medida_id": 3
+    },
+    {
+        "codigo": "A00008",
+        "nombre": "Libretas de Notas",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 35.00,
+        "estado": 1,
+        "categoria_id": 2,
+        "medida_id": 3
+    },
+    {
+        "codigo": "A00009",
+        "nombre": "Bolígrafo BIC",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 35.00,
+        "estado": 1,
+        "categoria_id": 2,
+        "medida_id": 3
+    },
+    {
+        "codigo": "A00010",
+        "nombre": "Cartuchos de Tinta HP",
+        "stock": 50,
+        "stock_min": 10,
+        "precio_venta": 35.00,
+        "estado": 1,
+        "categoria_id": 3,
+        "medida_id": 1
+    }
+
+]
